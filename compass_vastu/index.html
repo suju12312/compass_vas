@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>वास्तु कंपास - घर की दिशा जांचें</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>वास्तु कंपास</h1>
+        <p class="subtitle">घर की दिशा वास्तु के अनुसार जांचें</p>
+        
+        <div class="compass-container">
+            <div class="compass">
+                <div class="compass-inner">
+                    <div class="north">उत्तर</div>
+                    <div class="east">पूर्व</div>
+                    <div class="south">दक्षिण</div>
+                    <div class="west">पश्चिम</div>
+                    <div class="needle"></div>
+                </div>
+            </div>
+            <div class="direction-info">
+                <p>वर्तमान दिशा: <span id="current-direction">--</span></p>
+                <p>वास्तु स्थिति: <span id="vastu-status">--</span></p>
+            </div>
+        </div>
+
+        <div class="vastu-analysis" id="vastu-analysis">
+            <h2>वास्तु विश्लेषण</h2>
+            <div id="analysis-content">
+                <p>कंपास का उपयोग करके घर की दिशा जांचें</p>
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button id="start-btn">कंपास शुरू करें</button>
+            <button id="generate-pdf">PDF रिपोर्ट बनाएं</button>
+        </div>
+
+        <div class="instructions">
+            <h3>उपयोग के निर्देश:</h3>
+            <ol>
+                <li>अपने फोन को सपाट रखें</li>
+                <li>"कंपास शुरू करें" बटन पर क्लिक करें</li>
+                <li>फोन को घुमाकर दिशा जांचें</li>
+                <li>वास्तु विश्लेषण देखें</li>
+                <li>PDF रिपोर्ट डाउनलोड करें</li>
+            </ol>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

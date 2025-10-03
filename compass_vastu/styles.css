@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #d35400;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #7f8c8d;
+    margin-bottom: 30px;
+}
+
+.compass-container {
+    margin: 30px auto;
+}
+
+.compass {
+    width: 250px;
+    height: 250px;
+    margin: 0 auto;
+    position: relative;
+    border-radius: 50%;
+    background-color: #ecf0f1;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.compass-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.north, .east, .south, .west {
+    position: absolute;
+    font-weight: bold;
+}
+
+.north {
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #e74c3c;
+}
+
+.east {
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #3498db;
+}
+
+.south {
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #2ecc71;
+}
+
+.west {
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #f39c12;
+}
+
+.needle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 4px;
+    height: 100px;
+    background: linear-gradient(to bottom, #e74c3c 0%, #e74c3c 50%, #333 50%, #333 100%);
+    transform-origin: bottom center;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+}
+
+.direction-info {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.direction-info span {
+    font-weight: bold;
+}
+
+.vastu-analysis {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 30px auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+}
+
+.vastu-analysis h2 {
+    color: #d35400;
+    margin-bottom: 15px;
+}
+
+.buttons {
+    margin: 20px 0;
+}
+
+button {
+    background-color: #d35400;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 0 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #e67e22;
+}
+
+.instructions {
+    text-align: left;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 30px auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+}
+
+.instructions h3 {
+    color: #d35400;
+    margin-bottom: 15px;
+}
+
+.instructions ol {
+    padding-left: 20px;
+}
+
+.instructions li {
+    margin-bottom: 8px;
+}
+
+.good {
+    color: #2ecc71;
+}
+
+.bad {
+    color: #e74c3c;
+}
+
+.neutral {
+    color: #f39c12;
+}
+
+@media (max-width: 600px) {
+    .compass {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .buttons button {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+    }
+}
